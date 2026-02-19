@@ -1,0 +1,55 @@
+<html>
+    <body>
+        <canvas width="600" height="600"></canvas> 
+
+        <script>
+
+            let canvas = document.querySelector('canvas'); 
+            let context = canvas.getContext('2d');
+
+            //o canvas é um espaço 600x600 píxeis, e o (0,0) está no canto superior esquerdo 
+            context.fillStyle = 'blue';
+            // context.fillRect(100, 100, 400, 400);
+
+            context.lineWidth=4; //largura da linha à volta do retângulo
+            context.beginPath();
+            context.rect(100, 100, 400, 400);
+            context.stroke(); 
+
+            //desenhar um círculo
+            context.beginPath();
+            context.arc(300, 300, 100, 0, Math.PI * 2);
+            context.stroke();
+            //W3Schools tem todas as instruções se tiver alguma dúvida
+
+
+            let year = 2024;
+            let nextYear = year + 1;
+
+            let dinner = 'salad';
+            let sentence = 'Tonight, dinner will be ' + dinner;
+
+            function saySomething(param) {
+                console.log(param);
+            }
+
+            saySomething(sentence);
+
+            function add(a, b) {
+                return a + b;
+            }
+
+            let result = add(5, 7);
+            console.log(result);
+
+            let multiply = (a, b) => {
+                return a * b;
+            }
+
+            console.log(multiply);
+
+
+
+        </script>
+    </body>
+</html>
